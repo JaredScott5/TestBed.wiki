@@ -6,5 +6,8 @@ This wiki contains all you need to know to understand the purpose behind the Tes
 
 
 ***
-1. asdf
-2. afd
+**Purpose behind TestBed**
+***
+TestBed is a Continuous Integration project to simulate a modern development workflow found in many programming environments. Continuous integration allows automation of various tasks such as testing, checking for proper code 'grammar' and formatting, etc to allow software developers more time to add to the repository and less time working on repetitive tasks.
+Automated testing is performed using a combination of Jenkins, JUnit testing, and shell scripts. 
+The source code itself is analyzed through SonarQube to make sure that comments, API, complexity, and so forth falls within acceptable paramters.
