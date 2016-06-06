@@ -1,6 +1,6 @@
 Website
 ***
-![](https://github.com/JaredScott5/TestBed/blob/documentation/Web%20Diagram.png)
+![](https://github.com/JaredScott5/TestBed/blob/documentation/Web%20Site%20Diagram%20Alpha.png)
 
 ***
 Entity-Relation Diagram for SQL Tables
