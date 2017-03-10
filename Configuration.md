@@ -7,6 +7,8 @@
 ###Software
 * [NotePad++](https://notepad-plus-plus.org/)
 * [Google Chrome](https://www.google.com/chrome/browser/)
+* [Slack](https://slack.com/is?cvosrc=ppc.google.slack&cvo_campaign=&cvo_crid=100654133595&Matchtype=b&utm_source=google&utm_medium=ppc&utm_campaign=chatbrand&c3api=5542,32209847355,kwd-16140880&gclid=CJ3erbDnytICFVmewAodjJEBNw)
+* [Skype](https://www.skype.com/en/)
 
 #Platform Specific
 
