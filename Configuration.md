@@ -1,5 +1,3 @@
-#Configuration
-
 # All Platforms
 ###Libraries
 * [Bootstrap](http://getbootstrap.com/getting-started/)
@@ -18,7 +16,7 @@
 * [WAMP](http://www.wampserver.com/en/)
 
 ###OS X
-We have yet to develop this on OS X
+We have yet to develop on OS X
 
 ###Linux
-We have yet to develop this on Linux
+We have yet to develop on Linux
